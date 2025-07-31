@@ -1,3 +1,6 @@
 .DS_Store
 node_modules/
 *.log
+
+# Large 3D files
+assets/Trial/3DWorld/PLY图层 2_2025_07_31_065652.ply
